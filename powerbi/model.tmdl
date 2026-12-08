@@ -1,0 +1,129 @@
+model Model
+	culture: en-US
+
+table Hourly
+	column Month
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Month
+	column DayType
+		dataType: string
+		sourceColumn: DayType
+	column Hour
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Hour
+	column Hours
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Hours
+	column Casual
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Casual
+	column Registered
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Registered
+	column Rides
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Rides
+
+	measure 'Total Rides' = SUM(Hourly[Rides])
+		formatString: #,0
+		displayFolder: KPIs
+	measure 'Casual Share %' = DIVIDE(SUM(Hourly[Casual]), [Total Rides])
+		formatString: 0.0%
+		displayFolder: KPIs
+	measure 'Avg Rides per Hour' = DIVIDE([Total Rides], SUM(Hourly[Hours]))
+		formatString: #,0
+		displayFolder: KPIs
+	measure 'Peak 7 Hours Share %' =
+			VAR byHour = ADDCOLUMNS(VALUES(Hourly[Hour]), "@r", [Total Rides])
+			RETURN DIVIDE(SUMX(TOPN(7, byHour, [@r], DESC), [@r]), [Total Rides])
+		formatString: 0%
+		displayFolder: KPIs
+	measure 'Night 1-5am Share %' = DIVIDE(CALCULATE([Total Rides], Hourly[Hour] >= 1, Hourly[Hour] <= 4), [Total Rides])
+		formatString: 0.0%
+		displayFolder: KPIs
+
+	partition Hourly = m
+		mode: import
+		source = #"Hourly"
+
+table Weather
+	column Month
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Month
+	column DayType
+		dataType: string
+		sourceColumn: DayType
+	column Weather
+		dataType: string
+		sourceColumn: Weather
+	column Hours
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Hours
+	column Rides
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Rides
+
+	measure 'Rides per Hour (Weather)' = DIVIDE(SUM(Weather[Rides]), SUM(Weather[Hours]))
+		formatString: #,0
+		displayFolder: KPIs
+	measure 'Rain vs Clear %' =
+			VAR rain = CALCULATE([Rides per Hour (Weather)], Weather[Weather] = "Rain or snow")
+			VAR clear = CALCULATE([Rides per Hour (Weather)], Weather[Weather] = "Clear")
+			RETURN DIVIDE(rain, clear) - 1
+		formatString: +0%;-0%
+		displayFolder: KPIs
+
+	partition Weather = m
+		mode: import
+		source = #"Weather"
+
+table Daily
+	column Date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		sourceColumn: Date
+	column DayType
+		dataType: string
+		sourceColumn: DayType
+	column Weather
+		dataType: string
+		sourceColumn: Weather
+	column AvgTempC
+		dataType: double
+		summarizeBy: average
+		sourceColumn: AvgTempC
+	column Casual
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Casual
+	column Registered
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Registered
+	column Rides
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: Rides
+	column TempBand
+		dataType: string
+		sourceColumn: TempBand
+
+	measure 'Avg Rides per Day' = AVERAGE(Daily[Rides])
+		formatString: #,0
+		displayFolder: KPIs
+	measure 'Days' = COUNTROWS(Daily)
+		formatString: #,0
+		displayFolder: KPIs
+
+	partition Daily = m
+		mode: import
+		source = #"Daily"
