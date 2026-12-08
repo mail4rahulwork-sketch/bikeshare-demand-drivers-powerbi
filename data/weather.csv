@@ -1,0 +1,73 @@
+Month,DayType,Weather,Hours,Rides
+1,Weekend or holiday,Clear,154,7025
+1,Weekend or holiday,Cloudy or misty,89,3684
+1,Weekend or holiday,Rain or snow,16,471
+1,Working day,Clear,259,17061
+1,Working day,Cloudy or misty,136,8786
+1,Working day,Rain or snow,34,1162
+2,Weekend or holiday,Clear,141,10501
+2,Weekend or holiday,Cloudy or misty,53,3432
+2,Weekend or holiday,Rain or snow,19,681
+2,Working day,Clear,279,22770
+2,Working day,Cloudy or misty,110,8476
+2,Working day,Rain or snow,47,2355
+3,Weekend or holiday,Clear,117,12902
+3,Weekend or holiday,Cloudy or misty,57,3893
+3,Weekend or holiday,Rain or snow,15,213
+3,Working day,Clear,291,26593
+3,Working day,Cloudy or misty,182,17714
+3,Working day,Rain or snow,68,2730
+4,Weekend or holiday,Clear,126,22161
+4,Weekend or holiday,Cloudy or misty,86,8328
+4,Weekend or holiday,Rain or snow,28,1566
+4,Working day,Clear,278,41327
+4,Working day,Cloudy or misty,143,16746
+4,Working day,Rain or snow,58,4742
+5,Weekend or holiday,Clear,163,32152
+5,Weekend or holiday,Cloudy or misty,63,9685
+5,Weekend or holiday,Rain or snow,14,2632
+5,Working day,Clear,325,63272
+5,Working day,Cloudy or misty,128,21176
+5,Working day,Rain or snow,51,6904
+6,Weekend or holiday,Clear,134,26588
+6,Weekend or holiday,Cloudy or misty,54,12453
+6,Weekend or holiday,Rain or snow,4,1003
+6,Working day,Clear,398,79210
+6,Working day,Cloudy or misty,100,18931
+6,Working day,Rain or snow,30,5327
+7,Weekend or holiday,Clear,233,47598
+7,Weekend or holiday,Cloudy or misty,25,4569
+7,Weekend or holiday,Rain or snow,6,754
+7,Working day,Clear,404,76155
+7,Working day,Cloudy or misty,67,11140
+7,Working day,Rain or snow,9,1125
+8,Weekend or holiday,Clear,106,21324
+8,Weekend or holiday,Cloudy or misty,46,6163
+8,Weekend or holiday,Rain or snow,27,3075
+8,Working day,Clear,458,89316
+8,Working day,Cloudy or misty,73,13944
+8,Working day,Rain or snow,21,2869
+9,Weekend or holiday,Clear,126,25760
+9,Weekend or holiday,Cloudy or misty,80,15525
+9,Weekend or holiday,Rain or snow,10,1099
+9,Working day,Clear,216,41981
+9,Working day,Cloudy or misty,195,32872
+9,Working day,Rain or snow,90,10181
+10,Weekend or holiday,Clear,198,35653
+10,Weekend or holiday,Cloudy or misty,28,5978
+10,Weekend or holiday,Rain or snow,38,2658
+10,Working day,Clear,275,47822
+10,Working day,Cloudy or misty,141,24496
+10,Working day,Rain or snow,63,6904
+11,Weekend or holiday,Clear,197,26380
+11,Weekend or holiday,Cloudy or misty,41,7096
+11,Weekend or holiday,Rain or snow,2,68
+11,Working day,Clear,274,42915
+11,Working day,Cloudy or misty,133,19947
+11,Working day,Rain or snow,72,5761
+12,Weekend or holiday,Clear,204,21607
+12,Weekend or holiday,Cloudy or misty,32,2037
+12,Weekend or holiday,Rain or snow,2,125
+12,Working day,Clear,289,36980
+12,Working day,Cloudy or misty,156,23448
+12,Working day,Rain or snow,58,3126

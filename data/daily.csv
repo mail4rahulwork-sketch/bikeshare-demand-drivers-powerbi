@@ -1,0 +1,366 @@
+Date,DayType,Weather,AvgTempC,Casual,Registered
+2011-01-01,Weekend or holiday,Clear,14.1,331,654
+2011-01-02,Weekend or holiday,Cloudy or misty,14.9,131,670
+2011-01-03,Working day,Clear,8.1,120,1229
+2011-01-04,Working day,Clear,8.2,108,1454
+2011-01-05,Working day,Clear,9.3,82,1518
+2011-01-06,Working day,Clear,8.4,88,1518
+2011-01-07,Working day,Cloudy or misty,8.1,148,1362
+2011-01-08,Weekend or holiday,Clear,6.8,68,891
+2011-01-09,Weekend or holiday,Clear,5.7,54,768
+2011-01-10,Working day,Clear,6.2,41,1280
+2011-01-11,Working day,Cloudy or misty,6.9,43,1220
+2011-01-12,Working day,Clear,7.1,25,1137
+2011-01-13,Working day,Clear,6.8,38,1368
+2011-01-14,Working day,Clear,6.6,54,1367
+2011-01-15,Weekend or holiday,Clear,9.6,222,1026
+2011-01-16,Weekend or holiday,Clear,9.5,251,953
+2011-01-17,Weekend or holiday,Cloudy or misty,7.2,117,883
+2011-01-18,Working day,Cloudy or misty,8.9,9,674
+2011-01-19,Working day,Clear,12.0,78,1572
+2011-01-20,Working day,Cloudy or misty,10.7,83,1844
+2011-01-21,Working day,Clear,7.3,75,1468
+2011-01-22,Weekend or holiday,Clear,2.4,93,888
+2011-01-23,Weekend or holiday,Clear,4.0,150,836
+2011-01-24,Working day,Clear,4.0,86,1330
+2011-01-25,Working day,Cloudy or misty,9.2,186,1799
+2011-01-26,Working day,Rain or snow,8.9,34,472
+2011-01-27,Working day,Clear,8.0,15,416
+2011-01-28,Working day,Cloudy or misty,8.3,38,1129
+2011-01-29,Weekend or holiday,Clear,8.1,123,975
+2011-01-30,Weekend or holiday,Clear,8.9,140,956
+2011-01-31,Working day,Cloudy or misty,7.4,42,1459
+2011-02-01,Working day,Cloudy or misty,7.9,47,1313
+2011-02-02,Working day,Clear,10.7,72,1454
+2011-02-03,Working day,Clear,7.7,61,1489
+2011-02-04,Working day,Cloudy or misty,8.7,88,1620
+2011-02-05,Weekend or holiday,Rain or snow,9.6,100,905
+2011-02-06,Weekend or holiday,Clear,11.7,354,1269
+2011-02-07,Working day,Clear,11.1,120,1592
+2011-02-08,Working day,Clear,9.1,64,1466
+2011-02-09,Working day,Clear,5.5,53,1552
+2011-02-10,Working day,Clear,5.9,47,1491
+2011-02-11,Working day,Clear,7.8,149,1597
+2011-02-12,Weekend or holiday,Clear,9.1,288,1184
+2011-02-13,Weekend or holiday,Clear,13.0,397,1192
+2011-02-14,Working day,Clear,17.0,208,1705
+2011-02-15,Working day,Clear,10.9,140,1675
+2011-02-16,Working day,Clear,13.0,218,1897
+2011-02-17,Working day,Clear,17.9,259,2216
+2011-02-18,Working day,Clear,21.4,579,2348
+2011-02-19,Weekend or holiday,Clear,16.4,532,1103
+2011-02-20,Weekend or holiday,Clear,11.7,639,1173
+2011-02-21,Weekend or holiday,Cloudy or misty,12.4,195,912
+2011-02-22,Working day,Clear,7.5,74,1376
+2011-02-23,Working day,Clear,9.1,139,1778
+2011-02-24,Working day,Cloudy or misty,12.1,100,1707
+2011-02-25,Working day,Clear,14.9,120,1341
+2011-02-26,Weekend or holiday,Clear,11.6,424,1545
+2011-02-27,Weekend or holiday,Clear,14.1,694,1708
+2011-02-28,Working day,Rain or snow,16.7,81,1365
+2011-03-01,Working day,Clear,10.9,137,1714
+2011-03-02,Working day,Clear,13.7,231,1903
+2011-03-03,Working day,Clear,8.1,123,1562
+2011-03-04,Working day,Cloudy or misty,10.7,214,1730
+2011-03-05,Weekend or holiday,Cloudy or misty,15.8,640,1437
+2011-03-06,Weekend or holiday,Cloudy or misty,15.4,114,491
+2011-03-07,Working day,Clear,10.7,244,1628
+2011-03-08,Working day,Clear,12.0,316,1817
+2011-03-09,Working day,Cloudy or misty,12.1,191,1700
+2011-03-10,Working day,Rain or snow,16.0,46,577
+2011-03-11,Working day,Clear,13.0,247,1730
+2011-03-12,Weekend or holiday,Clear,13.5,724,1408
+2011-03-13,Weekend or holiday,Clear,15.8,982,1435
+2011-03-14,Working day,Clear,13.3,359,1687
+2011-03-15,Working day,Cloudy or misty,13.0,289,1767
+2011-03-16,Working day,Cloudy or misty,15.0,321,1871
+2011-03-17,Working day,Clear,17.0,424,2320
+2011-03-18,Working day,Clear,22.1,884,2355
+2011-03-19,Weekend or holiday,Clear,19.4,1424,1693
+2011-03-20,Weekend or holiday,Clear,13.6,1047,1424
+2011-03-21,Working day,Cloudy or misty,17.6,401,1676
+2011-03-22,Working day,Clear,18.1,460,2243
+2011-03-23,Working day,Cloudy or misty,14.2,203,1918
+2011-03-24,Working day,Cloudy or misty,11.7,166,1699
+2011-03-25,Working day,Clear,10.8,300,1910
+2011-03-26,Weekend or holiday,Clear,10.9,981,1515
+2011-03-27,Weekend or holiday,Clear,10.4,472,1221
+2011-03-28,Working day,Clear,10.8,222,1806
+2011-03-29,Working day,Clear,12.4,317,2108
+2011-03-30,Working day,Cloudy or misty,12.3,168,1368
+2011-03-31,Working day,Rain or snow,11.0,179,1506
+2011-04-01,Working day,Clear,12.3,307,1920
+2011-04-02,Weekend or holiday,Clear,12.9,898,1354
+2011-04-03,Weekend or holiday,Clear,15.5,1651,1598
+2011-04-04,Working day,Clear,23.5,734,2381
+2011-04-05,Working day,Clear,17.0,167,1628
+2011-04-06,Working day,Clear,16.0,413,2395
+2011-04-07,Working day,Clear,17.9,571,2570
+2011-04-08,Working day,Cloudy or misty,13.8,172,1299
+2011-04-09,Weekend or holiday,Cloudy or misty,14.0,879,1576
+2011-04-10,Weekend or holiday,Cloudy or misty,17.5,1188,1707
+2011-04-11,Working day,Clear,24.4,855,2493
+2011-04-12,Working day,Cloudy or misty,20.6,257,1777
+2011-04-13,Working day,Cloudy or misty,16.9,209,1953
+2011-04-14,Working day,Clear,19.2,529,2738
+2011-04-15,Weekend or holiday,Clear,18.3,642,2484
+2011-04-16,Weekend or holiday,Cloudy or misty,17.7,121,674
+2011-04-17,Weekend or holiday,Clear,18.7,1558,2186
+2011-04-18,Working day,Clear,21.0,669,2760
+2011-04-19,Working day,Cloudy or misty,20.7,409,2795
+2011-04-20,Working day,Clear,24.4,613,3331
+2011-04-21,Working day,Clear,18.8,745,3444
+2011-04-22,Working day,Rain or snow,13.8,177,1506
+2011-04-23,Weekend or holiday,Cloudy or misty,18.9,1462,2574
+2011-04-24,Weekend or holiday,Clear,23.8,1710,2481
+2011-04-25,Working day,Clear,24.9,773,3300
+2011-04-26,Working day,Clear,25.9,678,3722
+2011-04-27,Working day,Clear,25.4,547,3325
+2011-04-28,Working day,Cloudy or misty,25.3,569,3489
+2011-04-29,Working day,Clear,20.9,878,3717
+2011-04-30,Weekend or holiday,Clear,19.4,1965,3347
+2011-05-01,Weekend or holiday,Cloudy or misty,18.5,1138,2213
+2011-05-02,Working day,Cloudy or misty,22.5,847,3554
+2011-05-03,Working day,Cloudy or misty,25.3,603,3848
+2011-05-04,Working day,Clear,17.0,255,2378
+2011-05-05,Working day,Clear,18.8,614,3819
+2011-05-06,Working day,Clear,19.6,894,3714
+2011-05-07,Weekend or holiday,Clear,21.3,1612,3102
+2011-05-08,Weekend or holiday,Clear,21.7,1401,2932
+2011-05-09,Working day,Clear,21.8,664,3698
+2011-05-10,Working day,Clear,21.8,694,4109
+2011-05-11,Working day,Clear,22.2,550,3632
+2011-05-12,Working day,Clear,21.9,695,4169
+2011-05-13,Working day,Cloudy or misty,21.0,692,3413
+2011-05-14,Weekend or holiday,Cloudy or misty,21.4,902,2507
+2011-05-15,Weekend or holiday,Clear,23.1,1582,2971
+2011-05-16,Working day,Clear,23.7,773,3185
+2011-05-17,Working day,Cloudy or misty,23.0,678,3445
+2011-05-18,Working day,Clear,22.6,536,3319
+2011-05-19,Working day,Clear,21.8,735,3840
+2011-05-20,Working day,Clear,22.0,909,4008
+2011-05-21,Weekend or holiday,Clear,24.7,2258,3547
+2011-05-22,Weekend or holiday,Clear,24.8,1576,3084
+2011-05-23,Working day,Clear,25.9,836,3438
+2011-05-24,Working day,Clear,27.1,659,3833
+2011-05-25,Working day,Clear,27.1,740,4238
+2011-05-26,Working day,Clear,29.0,758,3919
+2011-05-27,Working day,Clear,27.9,871,3808
+2011-05-28,Weekend or holiday,Clear,26.9,2001,2757
+2011-05-29,Weekend or holiday,Clear,27.4,2355,2433
+2011-05-30,Weekend or holiday,Clear,30.1,1549,2549
+2011-05-31,Working day,Clear,31.8,673,3309
+2011-06-01,Working day,Clear,31.3,513,3461
+2011-06-02,Working day,Clear,29.3,736,4232
+2011-06-03,Working day,Clear,25.4,898,4414
+2011-06-04,Weekend or holiday,Clear,26.0,1869,3473
+2011-06-05,Weekend or holiday,Clear,26.6,1685,3221
+2011-06-06,Working day,Clear,27.8,673,3875
+2011-06-07,Working day,Clear,29.0,763,4070
+2011-06-08,Working day,Clear,31.8,676,3725
+2011-06-09,Working day,Cloudy or misty,33.1,563,3352
+2011-06-10,Working day,Clear,31.0,815,3771
+2011-06-11,Weekend or holiday,Clear,29.7,1729,3237
+2011-06-12,Weekend or holiday,Clear,28.4,1467,2993
+2011-06-13,Working day,Clear,26.0,863,4157
+2011-06-14,Working day,Clear,24.8,727,4164
+2011-06-15,Working day,Clear,25.7,769,4411
+2011-06-16,Working day,Cloudy or misty,25.8,545,3222
+2011-06-17,Working day,Clear,26.6,863,3981
+2011-06-18,Weekend or holiday,Clear,28.6,1807,3312
+2011-06-19,Weekend or holiday,Cloudy or misty,28.7,1639,3105
+2011-06-20,Working day,Clear,26.0,699,3311
+2011-06-21,Working day,Clear,27.9,774,4061
+2011-06-22,Working day,Clear,30.1,661,3846
+2011-06-23,Working day,Cloudy or misty,29.9,746,4044
+2011-06-24,Working day,Clear,29.7,969,4022
+2011-06-25,Weekend or holiday,Clear,28.5,1782,3420
+2011-06-26,Weekend or holiday,Clear,27.9,1920,3385
+2011-06-27,Working day,Cloudy or misty,28.0,854,3854
+2011-06-28,Working day,Clear,30.5,732,3916
+2011-06-29,Working day,Clear,29.9,848,4377
+2011-06-30,Working day,Clear,28.6,1027,4488
+2011-07-01,Working day,Clear,29.6,1246,4116
+2011-07-02,Weekend or holiday,Clear,30.3,2204,2915
+2011-07-03,Weekend or holiday,Clear,29.4,2282,2367
+2011-07-04,Weekend or holiday,Clear,29.8,3065,2978
+2011-07-05,Working day,Clear,30.6,1031,3634
+2011-07-06,Working day,Clear,29.5,784,3845
+2011-07-07,Working day,Clear,30.8,754,3838
+2011-07-08,Working day,Cloudy or misty,29.1,692,3348
+2011-07-09,Weekend or holiday,Clear,30.1,1988,3348
+2011-07-10,Weekend or holiday,Clear,30.6,1743,3138
+2011-07-11,Working day,Clear,31.3,723,3363
+2011-07-12,Working day,Clear,32.6,662,3596
+2011-07-13,Working day,Clear,30.6,748,3594
+2011-07-14,Working day,Clear,27.9,888,4196
+2011-07-15,Working day,Clear,27.2,1318,4220
+2011-07-16,Weekend or holiday,Clear,28.2,2418,3505
+2011-07-17,Weekend or holiday,Clear,29.5,2006,3296
+2011-07-18,Working day,Clear,30.6,841,3617
+2011-07-19,Working day,Clear,31.8,752,3789
+2011-07-20,Working day,Clear,31.5,644,3688
+2011-07-21,Working day,Cloudy or misty,33.4,632,3152
+2011-07-22,Working day,Clear,34.8,562,2825
+2011-07-23,Weekend or holiday,Clear,34.8,987,2298
+2011-07-24,Weekend or holiday,Clear,34.0,1050,2556
+2011-07-25,Working day,Clear,30.5,568,3272
+2011-07-26,Working day,Clear,31.6,750,3840
+2011-07-27,Working day,Clear,31.8,755,3901
+2011-07-28,Working day,Clear,31.9,606,3784
+2011-07-29,Working day,Clear,34.4,670,3176
+2011-07-30,Weekend or holiday,Clear,33.0,1559,2916
+2011-07-31,Weekend or holiday,Clear,33.0,1524,2778
+2011-08-01,Working day,Clear,31.6,729,3537
+2011-08-02,Working day,Clear,32.1,801,4044
+2011-08-03,Working day,Cloudy or misty,30.0,467,3107
+2011-08-04,Working day,Cloudy or misty,29.1,799,3777
+2011-08-05,Working day,Clear,29.1,1023,3843
+2011-08-06,Weekend or holiday,Clear,29.4,1521,2773
+2011-08-07,Weekend or holiday,Clear,30.4,1298,2487
+2011-08-08,Working day,Clear,31.4,846,3480
+2011-08-09,Working day,Clear,31.8,907,3695
+2011-08-10,Working day,Clear,31.4,884,3896
+2011-08-11,Working day,Clear,29.4,812,3980
+2011-08-12,Working day,Clear,29.0,1051,3854
+2011-08-13,Weekend or holiday,Cloudy or misty,28.1,1504,2646
+2011-08-14,Weekend or holiday,Clear,27.7,1338,2482
+2011-08-15,Working day,Clear,27.3,775,3563
+2011-08-16,Working day,Clear,28.7,721,4004
+2011-08-17,Working day,Clear,29.7,668,4026
+2011-08-18,Working day,Clear,29.2,639,3166
+2011-08-19,Working day,Clear,28.1,797,3356
+2011-08-20,Weekend or holiday,Clear,28.6,1914,3277
+2011-08-21,Weekend or holiday,Clear,29.1,1249,2624
+2011-08-22,Working day,Clear,28.4,833,3925
+2011-08-23,Working day,Clear,26.3,1281,4614
+2011-08-24,Working day,Clear,27.6,949,4181
+2011-08-25,Working day,Clear,28.1,435,3107
+2011-08-26,Working day,Clear,28.7,768,3893
+2011-08-27,Weekend or holiday,Cloudy or misty,27.9,226,889
+2011-08-28,Weekend or holiday,Clear,29.0,1415,2919
+2011-08-29,Working day,Clear,26.1,729,3905
+2011-08-30,Working day,Clear,26.2,775,4429
+2011-08-31,Working day,Clear,26.9,688,4370
+2011-09-01,Working day,Clear,26.9,783,4332
+2011-09-02,Working day,Cloudy or misty,26.4,875,3852
+2011-09-03,Weekend or holiday,Clear,27.4,1935,2549
+2011-09-04,Weekend or holiday,Clear,29.1,2521,2419
+2011-09-05,Weekend or holiday,Cloudy or misty,27.6,1236,2115
+2011-09-06,Working day,Rain or snow,22.1,204,2506
+2011-09-07,Working day,Rain or snow,24.6,118,1878
+2011-09-08,Working day,Rain or snow,26.0,153,1689
+2011-09-09,Working day,Clear,26.6,417,3127
+2011-09-10,Weekend or holiday,Clear,27.1,1750,3595
+2011-09-11,Weekend or holiday,Clear,26.8,1633,3413
+2011-09-12,Working day,Clear,26.4,690,4023
+2011-09-13,Working day,Clear,26.7,701,4062
+2011-09-14,Working day,Clear,27.6,647,4138
+2011-09-15,Working day,Clear,23.7,428,3231
+2011-09-16,Working day,Clear,19.2,742,4018
+2011-09-17,Weekend or holiday,Clear,20.2,1434,3077
+2011-09-18,Weekend or holiday,Clear,20.8,1353,2921
+2011-09-19,Working day,Cloudy or misty,22.5,691,3848
+2011-09-20,Working day,Cloudy or misty,23.0,438,3203
+2011-09-21,Working day,Cloudy or misty,24.4,539,3813
+2011-09-22,Working day,Cloudy or misty,25.8,555,4240
+2011-09-23,Working day,Rain or snow,25.0,258,2137
+2011-09-24,Weekend or holiday,Cloudy or misty,24.9,1776,3647
+2011-09-25,Weekend or holiday,Cloudy or misty,26.0,1544,3466
+2011-09-26,Working day,Cloudy or misty,26.6,684,3946
+2011-09-27,Working day,Cloudy or misty,26.1,477,3643
+2011-09-28,Working day,Clear,26.0,480,3427
+2011-09-29,Working day,Clear,25.3,653,4186
+2011-09-30,Working day,Clear,23.1,830,4372
+2011-10-01,Weekend or holiday,Cloudy or misty,16.8,480,1949
+2011-10-02,Weekend or holiday,Rain or snow,14.6,616,2302
+2011-10-03,Working day,Cloudy or misty,15.8,330,3240
+2011-10-04,Working day,Clear,19.9,486,3970
+2011-10-05,Working day,Clear,22.1,559,4267
+2011-10-06,Working day,Clear,20.3,639,4126
+2011-10-07,Working day,Clear,20.9,949,4036
+2011-10-08,Weekend or holiday,Clear,21.4,2235,3174
+2011-10-09,Weekend or holiday,Clear,22.2,2397,3114
+2011-10-10,Weekend or holiday,Clear,23.4,1514,3603
+2011-10-11,Working day,Cloudy or misty,23.2,667,3896
+2011-10-12,Working day,Rain or snow,22.3,217,2199
+2011-10-13,Working day,Cloudy or misty,24.2,290,2623
+2011-10-14,Working day,Clear,22.6,529,3115
+2011-10-15,Weekend or holiday,Clear,20.8,1899,3318
+2011-10-16,Weekend or holiday,Clear,21.0,1748,3293
+2011-10-17,Working day,Clear,21.9,713,3857
+2011-10-18,Working day,Clear,21.8,637,4111
+2011-10-19,Working day,Rain or snow,22.2,254,2170
+2011-10-20,Working day,Clear,19.5,471,3724
+2011-10-21,Working day,Clear,17.5,676,3628
+2011-10-22,Weekend or holiday,Clear,17.3,1499,2809
+2011-10-23,Weekend or holiday,Clear,17.3,1619,2762
+2011-10-24,Working day,Clear,19.0,699,3488
+2011-10-25,Working day,Clear,19.3,695,3992
+2011-10-26,Working day,Clear,19.9,404,3490
+2011-10-27,Working day,Rain or snow,19.3,240,2419
+2011-10-28,Working day,Clear,13.6,456,3291
+2011-10-29,Weekend or holiday,Rain or snow,10.4,57,570
+2011-10-30,Weekend or holiday,Clear,13.1,885,2446
+2011-10-31,Working day,Clear,13.9,362,3307
+2011-11-01,Working day,Clear,16.4,410,3658
+2011-11-02,Working day,Clear,15.5,370,3816
+2011-11-03,Working day,Clear,16.7,318,3656
+2011-11-04,Working day,Cloudy or misty,16.5,470,3576
+2011-11-05,Weekend or holiday,Clear,13.4,1156,2770
+2011-11-06,Weekend or holiday,Clear,14.3,952,2697
+2011-11-07,Working day,Clear,16.2,373,3662
+2011-11-08,Working day,Clear,16.7,376,3829
+2011-11-09,Working day,Clear,16.4,305,3804
+2011-11-10,Working day,Cloudy or misty,15.6,190,2743
+2011-11-11,Weekend or holiday,Clear,13.3,440,2928
+2011-11-12,Weekend or holiday,Clear,14.6,1275,2792
+2011-11-13,Weekend or holiday,Clear,18.1,1004,2713
+2011-11-14,Working day,Clear,21.7,595,3891
+2011-11-15,Working day,Cloudy or misty,21.7,449,3746
+2011-11-16,Working day,Rain or snow,18.7,145,1672
+2011-11-17,Working day,Cloudy or misty,14.0,139,2914
+2011-11-18,Working day,Clear,11.2,245,3147
+2011-11-19,Weekend or holiday,Clear,13.5,943,2720
+2011-11-20,Weekend or holiday,Cloudy or misty,19.0,787,2733
+2011-11-21,Working day,Rain or snow,18.3,220,2545
+2011-11-22,Working day,Rain or snow,17.1,69,1538
+2011-11-23,Working day,Cloudy or misty,18.1,112,2454
+2011-11-24,Weekend or holiday,Clear,15.3,560,935
+2011-11-25,Working day,Clear,15.4,1095,1697
+2011-11-26,Weekend or holiday,Clear,15.4,1249,1819
+2011-11-27,Weekend or holiday,Clear,18.8,810,2261
+2011-11-28,Working day,Clear,20.6,253,3614
+2011-11-29,Working day,Clear,18.8,96,2818
+2011-11-30,Working day,Clear,13.3,188,3425
+2011-12-01,Working day,Clear,12.8,182,3545
+2011-12-02,Working day,Clear,12.9,268,3672
+2011-12-03,Weekend or holiday,Clear,12.3,706,2908
+2011-12-04,Weekend or holiday,Clear,13.6,634,2851
+2011-12-05,Working day,Clear,15.8,233,3578
+2011-12-06,Working day,Rain or snow,19.0,126,2468
+2011-12-07,Working day,Rain or snow,16.8,50,655
+2011-12-08,Working day,Clear,10.9,150,3172
+2011-12-09,Working day,Clear,11.9,261,3359
+2011-12-10,Weekend or holiday,Clear,11.3,502,2688
+2011-12-11,Weekend or holiday,Clear,9.1,377,2366
+2011-12-12,Working day,Clear,9.8,143,3167
+2011-12-13,Working day,Clear,11.6,155,3368
+2011-12-14,Working day,Cloudy or misty,13.0,178,3562
+2011-12-15,Working day,Cloudy or misty,17.3,181,3528
+2011-12-16,Working day,Cloudy or misty,15.4,178,3399
+2011-12-17,Weekend or holiday,Clear,10.6,275,2464
+2011-12-18,Weekend or holiday,Clear,9.8,220,2211
+2011-12-19,Working day,Clear,11.3,260,3143
+2011-12-20,Working day,Cloudy or misty,15.8,216,3534
+2011-12-21,Working day,Cloudy or misty,17.6,107,2553
+2011-12-22,Working day,Cloudy or misty,17.4,227,2841
+2011-12-23,Working day,Clear,15.3,163,2046
+2011-12-24,Weekend or holiday,Clear,12.4,155,856
+2011-12-25,Weekend or holiday,Clear,11.3,303,451
+2011-12-26,Weekend or holiday,Clear,13.2,430,887
+2011-12-27,Working day,Clear,13.3,103,1059
+2011-12-28,Working day,Clear,12.3,255,2047
+2011-12-29,Working day,Clear,10.2,254,2169
+2011-12-30,Working day,Clear,12.8,491,2508
+2011-12-31,Weekend or holiday,Clear,16.8,665,1820
